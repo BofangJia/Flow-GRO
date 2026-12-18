@@ -2,11 +2,11 @@
 
 # Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
 
-Bofang Jia<sup>1</sup>, Kai Tang<sup>2</sup>, Yingqi Zheng<sup>1</sup>, Wei Xiao<sup>3</sup>, Haichao Liu<sup>1</sup>,
-Zhenyu Wu<sup>4</sup>, Xinyang Song<sup>1</sup>, Yuquan Xue<sup>1</sup>, Ziwei Wang<sup>1✉</sup>
+Bofang Jia<sup>1</sup>, Kai Tang<sup>1</sup>, Yingqi Zheng<sup>1</sup>, Wei Xiao<sup>2</sup>, Haichao Liu<sup>1</sup>,
+Zhenyu Wu<sup>3</sup>, Xinyang Song<sup>1</sup>, Yuquan Xue<sup>1</sup>, Ziwei Wang<sup>1✉</sup>
 
-<sup>1</sup>Nanyang Technological University, <sup>2</sup>Peking University, <sup>3</sup>Fudan University,
-<sup>4</sup>Beijing University of Posts and Telecommunications
+<sup>1</sup>Nanyang Technological University, <sup>2</sup>Fudan University,
+<sup>3</sup>Beijing University of Posts and Telecommunications
 
 <sup>✉</sup>Corresponding Author
 
